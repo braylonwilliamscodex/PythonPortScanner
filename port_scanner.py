@@ -26,6 +26,5 @@ def scan(host, start_port=1, end_port=1024):
                 print(f" [OPEN] Port {port}")
                 open_ports.append(port)
     print(f"\nDone. {len(open_ports)} open ports found.")
-
-
+scan("127.0.0.1")
     
