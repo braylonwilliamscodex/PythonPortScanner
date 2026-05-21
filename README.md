@@ -25,5 +25,3 @@ By default it scans ports 1–1024 on localhost (127.0.0.1). Edit the bottom of 
 ## Disclaimer
 Only scan systems you own or have explicit permission to scan. Unauthorized port scanning may be illegal.
 
-## Author
-Built as part of a 6-month cybersecurity learning roadmap covering pentesting, cloud security, and AI security.
